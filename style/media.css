@@ -1,0 +1,79 @@
+@media all and (width < 640px){
+    .xs-flex{
+        display: flex;
+    }
+    .xs-block{
+        display: block;
+    }
+    .xs-p-10{
+        padding: 10%;
+    }
+    .xs-16{
+        width: 16.666%;
+    }
+
+    .xs-20{
+        width: 20%;
+    }
+
+.xs-25{
+        width: 25%;
+    }
+
+    .xs-30{
+        width: 30%;
+    }
+    .xs-50{
+        width: 50%;
+    }
+    .xs-100{
+        width: 100%;
+    }
+
+}
+
+@media all and (640px <= width < 768px){
+    .xs-p-10{
+        padding: 10%;
+    }
+    .xs-16{
+        width: 16.666%;
+    }
+
+    .xs-20{
+        width: 20%;
+    }
+
+.xs-25{
+        width: 25%;
+    }
+
+    .xs-30{
+        width: 30%;
+    }
+    .xs-50{
+        width: 50%;
+    }
+    .xs-100{
+        width: 100%;
+    }
+}@media all and (768px <=width < 1024px){
+    .item{
+        width: 33.33333%;
+    }
+}
+@media all and (1024px<= width < 1280px){
+    .item{
+        width: 25%;
+    }
+}
+@media all and (1280px<= width <1536px){
+    .item{
+        width: 20%;
+    }
+}
+@media all and (1536px<= width){
+    .item{
+        width: 16.6666%;
+    }
+}
